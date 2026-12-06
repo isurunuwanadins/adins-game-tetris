@@ -1,2 +1,7 @@
-# adins-game-tetris
-Tetris Classic Studio (game) — Managed by Adins CMS Studio
+# Tetris Classic Studio
+
+- Type: `game`
+- Slug: `tetris`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
